@@ -56,6 +56,7 @@ chmod +x script2_foss_package.sh
 chmod +x script3_disk_permission.sh
 chmod +x script4_log_analyzer.sh
 chmod +x script5_manifesto_generator.sh
+...
 
 3. Run the scripts as needed:
 ./script1_system_identity.sh
