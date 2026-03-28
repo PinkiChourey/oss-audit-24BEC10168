@@ -6,7 +6,6 @@
 
 **Chosen Software:** Python (PSF License)
 
----
 
 ## Project Overview
 
@@ -20,7 +19,7 @@ This project is an **Open Source Software (OSS) audit** designed to analyze:
 
 Each script is modular and can be executed individually, making the project easy to run and extend.
 
----
+
 
 ## Repository Structure
 oss-audit-24BEC10168/
@@ -31,7 +30,6 @@ oss-audit-24BEC10168/
 ├── script5_manifesto_generator.sh
 └── README.md
 
----
 
 ## Prerequisites
 
@@ -40,7 +38,7 @@ oss-audit-24BEC10168/
 - **Python3** installed
 - Access to terminal with `sudo` privileges (for certain system checks)
 
----
+
 
 ## Step-by-Step Setup
 
